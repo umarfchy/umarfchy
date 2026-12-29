@@ -12,7 +12,7 @@ Enjoy developing modern, cutting-edge web applications and scalable systems. Exp
 
 See works @ https://github.com/umarfchy 
 
-Contact @ umarfchy@gmail.com 
+Contact @ umar@umarchowdhury.com 
 
 Website: https://umarchowdhury.com
 
